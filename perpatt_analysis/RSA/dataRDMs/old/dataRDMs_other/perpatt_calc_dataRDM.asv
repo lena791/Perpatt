@@ -1,0 +1,47 @@
+% Takes a subject number (directory is harcoded) and a logical ROI mask
+% Returns the data RDM for that specific person
+% RDM is averaged over all 5 runs
+% Split for self, other, and self & other
+
+%% Function
+function dataRDM = perpatt_calc_dataRDM(subNum, logicalROI)
+
+dataFold  = 'C:\frolichs\perpatt\perpatt_analysis\RSA\itemBetaUnsmooth';
+subs      = dir([dataFold '\sub*']);
+
+betaPath  = [dataFold '\' subs(subNum).name];
+betaFiles = dir([betaPath, '\beta*.nii']);
+
+% Because I want to have 3 RDMs: self, other, and self & other
+betaIndex = [[ones(1,40), zeros(1,46)]; ...
+            [zeros(1,40), ones(1,40), zeros(1,6)]; ...
+            [ones(1,80), zeros(1,6)]];
+betaSize  = [40, 40, 80];
+dataRDM   = cell(1,3);
+
+% Creates a 4D structure with all Beta's (One Betamap is the values for
+% whole brain 3D structure)
+% Only take the beta's we care about
+for iSplit = 1:3
+    betaInt = find([repmat(betaIndex(iSplit,:),1,5), zeros(1,5)]);
+    cnt = 1;
+    for iBeta = betaInt
+        betaDat = spm_read_vols(spm_vol([betaPath '\' betaFiles(iBeta).name]));
+        if cnt == 1
+            betaMaps = zeros([size(betaDat),length(betaInt)],'single');
+        end
+        betaMaps(:,:,:,cnt) = betaDat;
+        cnt = cnt + 1;
+    end
+    % Average the beta's over the sessions & get ROI voxels
+    getBeta    = 1:betaSize(iSplit):betaSize(iSplit)*5;
+    avgBetaROI = zeros(sum(logicalROI,'all'),betaSize(iSplit));
+    
+    for iPers = 0:(betaSize(iSplit)-1)
+        betaAvg = mean(betaMaps(:,:,:,(getBeta+iPers)),4);
+        % Take the voxels from the ROI
+        avgBetaROI(:,iPers+1) = betaAvg(logicalROI);
+    end
+    % Use Pearson Correlation to calculate the Dissimilarity Matrix
+    dataRDM{iSplit} = 1 - corr(avgBetaROI,'rows','complete');
+end

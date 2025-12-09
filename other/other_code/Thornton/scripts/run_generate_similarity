@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+# type: sbatch -J name -t time --mem MB script.sh
+# Keep lines starting with #SBATCH together and at top of script! Modify settings as appropriate.
+
+#SBATCH -J gensim					# Job name
+#SBATCH -o output/gensim-%j.out			# Output file name
+#SBATCH -p all					# Set partition to 'all' (don't change)
+#SBATCH --workdir=./				# Set working directory
+#SBATCH -t 2880					# Set runtime in hh:mm:ss, d-hh, d-hh:mm, mm:ss, or m
+#SBATCH --mem 10000				# Set amount of memory in MB (1GB = 1024 MB)
+#SBATCH -c 2
+#SBATCH --mail-user=miriamw@princeton.edu	# Set user email for notifications
+#SBATCH --mail-type=ALL				# Set notification type
+
+
+if [[ $# -lt 2 ]]; then echo "Please provide at least 2 arguments: pfile, subjects (in bash array form)"; exit; fi
+
+pfile="$1"; shift
+subs=( "$@" )
+if [[ $subs -eq 9999 ]] || [[ $subs == 'all' ]]; then
+	subs=( {3..6} {8..11} 13 14 {16..23} {25..34} {37..40} 42 43 44 )
+fi
+
+for s in ${subs[@]}; do
+	echo "$(date) launching generate similarity for subject $s and pfile $pfile"
+	sbatch sbatch_generate_similarity $pfile $s
+done

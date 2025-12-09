@@ -1,0 +1,143 @@
+%-----------------------------------------------------------------------
+% Job saved on 11-Mar-2022 18:20:57 by cfg_util (rev $Rev: 7345 $)
+% spm SPM - SPM12 (7771)
+% cfg_basicio BasicIO - Unknown
+%-----------------------------------------------------------------------
+matlabbatch{1}.spm.temporal.st.scans = {
+                                        '<UNDEFINED>'
+                                        '<UNDEFINED>'
+                                        '<UNDEFINED>'
+                                        '<UNDEFINED>'
+                                        '<UNDEFINED>'
+                                        }';
+matlabbatch{1}.spm.temporal.st.nslices = 42;
+matlabbatch{1}.spm.temporal.st.tr = 1.313;
+matlabbatch{1}.spm.temporal.st.ta = 0;
+matlabbatch{1}.spm.temporal.st.so = [1250.47619047619 1190.92970521542 1131.38321995465 1071.83673469388 1012.29024943311 952.743764172335 893.197278911565 833.650793650794 774.104308390023 714.557823129252 655.011337868481 595.46485260771 535.918367346939 476.371882086168 416.825396825397 357.278911564626 297.732426303855 238.185941043084 178.639455782313 119.092970521542 59.546485260771 1250.47619047619 1190.92970521542 1131.38321995465 1071.83673469388 1012.29024943311 952.743764172335 893.197278911565 833.650793650794 774.104308390023 714.557823129252 655.011337868481 595.46485260771 535.918367346939 476.371882086168 416.825396825397 357.278911564626 297.732426303855 238.185941043084 178.639455782313 119.092970521542 59.546485260771];
+matlabbatch{1}.spm.temporal.st.refslice = 59.546485260771;
+matlabbatch{1}.spm.temporal.st.prefix = 'a';
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.data.presubphasemag.phase = '<UNDEFINED>';
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.data.presubphasemag.magnitude = '<UNDEFINED>';
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.et = [5.51 7.97];
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.maskbrain = 0;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.blipdir = -1;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.tert = 51.75;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.epifm = 0;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.ajm = 0;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.uflags.method = 'Mark3D';
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.uflags.fwhm = 10;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.uflags.pad = 0;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.uflags.ws = 1;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.mflags.template = {'C:\korn\spm12\toolbox\FieldMap\T1.nii'};
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.mflags.fwhm = 5;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.mflags.nerode = 2;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.mflags.ndilate = 4;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.mflags.thresh = 0.5;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.defaults.defaultsval.mflags.reg = 0.02;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.session(1).epi(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 1)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','files'));
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.session(2).epi(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 2)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{2}, '.','files'));
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.session(3).epi(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 3)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{3}, '.','files'));
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.session(4).epi(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 4)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{4}, '.','files'));
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.session(5).epi(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 5)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{5}, '.','files'));
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.matchvdm = 1;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.sessname = 'session';
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.writeunwarped = 1;
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.anat = '';
+matlabbatch{2}.spm.tools.fieldmap.calculatevdm.subj.matchanat = 0;
+matlabbatch{3}.spm.spatial.realignunwarp.data(1).scans(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 1)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','files'));
+matlabbatch{3}.spm.spatial.realignunwarp.data(1).pmscan(1) = cfg_dep('Calculate VDM: Voxel displacement map (Subj 1, Session 1)', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','vdmfile', '{}',{1}));
+matlabbatch{3}.spm.spatial.realignunwarp.data(2).scans(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 2)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{2}, '.','files'));
+matlabbatch{3}.spm.spatial.realignunwarp.data(2).pmscan(1) = cfg_dep('Calculate VDM: Voxel displacement map (Subj 1, Session 2)', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','vdmfile', '{}',{2}));
+matlabbatch{3}.spm.spatial.realignunwarp.data(3).scans(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 3)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{3}, '.','files'));
+matlabbatch{3}.spm.spatial.realignunwarp.data(3).pmscan(1) = cfg_dep('Calculate VDM: Voxel displacement map (Subj 1, Session 3)', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','vdmfile', '{}',{3}));
+matlabbatch{3}.spm.spatial.realignunwarp.data(4).scans(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 4)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{4}, '.','files'));
+matlabbatch{3}.spm.spatial.realignunwarp.data(4).pmscan(1) = cfg_dep('Calculate VDM: Voxel displacement map (Subj 1, Session 4)', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','vdmfile', '{}',{4}));
+matlabbatch{3}.spm.spatial.realignunwarp.data(5).scans(1) = cfg_dep('Slice Timing: Slice Timing Corr. Images (Sess 5)', substruct('.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{5}, '.','files'));
+matlabbatch{3}.spm.spatial.realignunwarp.data(5).pmscan(1) = cfg_dep('Calculate VDM: Voxel displacement map (Subj 1, Session 5)', substruct('.','val', '{}',{2}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','vdmfile', '{}',{5}));
+matlabbatch{3}.spm.spatial.realignunwarp.eoptions.quality = 0.9;
+matlabbatch{3}.spm.spatial.realignunwarp.eoptions.sep = 4;
+matlabbatch{3}.spm.spatial.realignunwarp.eoptions.fwhm = 5;
+matlabbatch{3}.spm.spatial.realignunwarp.eoptions.rtm = 0;
+matlabbatch{3}.spm.spatial.realignunwarp.eoptions.einterp = 2;
+matlabbatch{3}.spm.spatial.realignunwarp.eoptions.ewrap = [0 0 0];
+matlabbatch{3}.spm.spatial.realignunwarp.eoptions.weight = '';
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.basfcn = [12 12];
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.regorder = 1;
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.lambda = 100000;
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.jm = 0;
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.fot = [4 5];
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.sot = [];
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.uwfwhm = 4;
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.rem = 1;
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.noi = 5;
+matlabbatch{3}.spm.spatial.realignunwarp.uweoptions.expround = 'Average';
+matlabbatch{3}.spm.spatial.realignunwarp.uwroptions.uwwhich = [2 1];
+matlabbatch{3}.spm.spatial.realignunwarp.uwroptions.rinterp = 4;
+matlabbatch{3}.spm.spatial.realignunwarp.uwroptions.wrap = [0 0 0];
+matlabbatch{3}.spm.spatial.realignunwarp.uwroptions.mask = 1;
+matlabbatch{3}.spm.spatial.realignunwarp.uwroptions.prefix = 'u';
+matlabbatch{4}.spm.spatial.coreg.estwrite.ref(1) = cfg_dep('Realign & Unwarp: Unwarped Mean Image', substruct('.','val', '{}',{3}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','meanuwr'));
+matlabbatch{4}.spm.spatial.coreg.estwrite.source = '<UNDEFINED>';
+matlabbatch{4}.spm.spatial.coreg.estwrite.other = {''};
+matlabbatch{4}.spm.spatial.coreg.estwrite.eoptions.cost_fun = 'nmi';
+matlabbatch{4}.spm.spatial.coreg.estwrite.eoptions.sep = [4 2];
+matlabbatch{4}.spm.spatial.coreg.estwrite.eoptions.tol = [0.02 0.02 0.02 0.001 0.001 0.001 0.01 0.01 0.01 0.001 0.001 0.001];
+matlabbatch{4}.spm.spatial.coreg.estwrite.eoptions.fwhm = [7 7];
+matlabbatch{4}.spm.spatial.coreg.estwrite.roptions.interp = 4;
+matlabbatch{4}.spm.spatial.coreg.estwrite.roptions.wrap = [0 0 0];
+matlabbatch{4}.spm.spatial.coreg.estwrite.roptions.mask = 0;
+matlabbatch{4}.spm.spatial.coreg.estwrite.roptions.prefix = 'r';
+matlabbatch{5}.spm.spatial.preproc.channel.vols(1) = cfg_dep('Coregister: Estimate & Reslice: Resliced Images', substruct('.','val', '{}',{4}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','rfiles'));
+matlabbatch{5}.spm.spatial.preproc.channel.biasreg = 0.001;
+matlabbatch{5}.spm.spatial.preproc.channel.biasfwhm = 60;
+matlabbatch{5}.spm.spatial.preproc.channel.write = [0 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(1).tpm = {'C:\korn\spm12\tpm\TPM.nii,1'};
+matlabbatch{5}.spm.spatial.preproc.tissue(1).ngaus = 1;
+matlabbatch{5}.spm.spatial.preproc.tissue(1).native = [1 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(1).warped = [0 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(2).tpm = {'C:\korn\spm12\tpm\TPM.nii,2'};
+matlabbatch{5}.spm.spatial.preproc.tissue(2).ngaus = 1;
+matlabbatch{5}.spm.spatial.preproc.tissue(2).native = [1 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(2).warped = [0 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(3).tpm = {'C:\korn\spm12\tpm\TPM.nii,3'};
+matlabbatch{5}.spm.spatial.preproc.tissue(3).ngaus = 2;
+matlabbatch{5}.spm.spatial.preproc.tissue(3).native = [1 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(3).warped = [0 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(4).tpm = {'C:\korn\spm12\tpm\TPM.nii,4'};
+matlabbatch{5}.spm.spatial.preproc.tissue(4).ngaus = 3;
+matlabbatch{5}.spm.spatial.preproc.tissue(4).native = [1 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(4).warped = [0 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(5).tpm = {'C:\korn\spm12\tpm\TPM.nii,5'};
+matlabbatch{5}.spm.spatial.preproc.tissue(5).ngaus = 4;
+matlabbatch{5}.spm.spatial.preproc.tissue(5).native = [1 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(5).warped = [0 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(6).tpm = {'C:\korn\spm12\tpm\TPM.nii,6'};
+matlabbatch{5}.spm.spatial.preproc.tissue(6).ngaus = 2;
+matlabbatch{5}.spm.spatial.preproc.tissue(6).native = [0 0];
+matlabbatch{5}.spm.spatial.preproc.tissue(6).warped = [0 0];
+matlabbatch{5}.spm.spatial.preproc.warp.mrf = 1;
+matlabbatch{5}.spm.spatial.preproc.warp.cleanup = 1;
+matlabbatch{5}.spm.spatial.preproc.warp.reg = [0 0.001 0.5 0.05 0.2];
+matlabbatch{5}.spm.spatial.preproc.warp.affreg = 'mni';
+matlabbatch{5}.spm.spatial.preproc.warp.fwhm = 0;
+matlabbatch{5}.spm.spatial.preproc.warp.samp = 3;
+matlabbatch{5}.spm.spatial.preproc.warp.write = [0 1];
+matlabbatch{5}.spm.spatial.preproc.warp.vox = NaN;
+matlabbatch{5}.spm.spatial.preproc.warp.bb = [NaN NaN NaN
+                                              NaN NaN NaN];
+matlabbatch{6}.spm.spatial.normalise.write.subj.def(1) = cfg_dep('Segment: Forward Deformations', substruct('.','val', '{}',{5}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','fordef', '()',{':'}));
+matlabbatch{6}.spm.spatial.normalise.write.subj.resample(1) = cfg_dep('Realign & Unwarp: Unwarped Images (Sess 1)', substruct('.','val', '{}',{3}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','sess', '()',{1}, '.','uwrfiles'));
+matlabbatch{6}.spm.spatial.normalise.write.subj.resample(2) = cfg_dep('Realign & Unwarp: Unwarped Images (Sess 2)', substruct('.','val', '{}',{3}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','sess', '()',{2}, '.','uwrfiles'));
+matlabbatch{6}.spm.spatial.normalise.write.subj.resample(3) = cfg_dep('Realign & Unwarp: Unwarped Images (Sess 3)', substruct('.','val', '{}',{3}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','sess', '()',{3}, '.','uwrfiles'));
+matlabbatch{6}.spm.spatial.normalise.write.subj.resample(4) = cfg_dep('Realign & Unwarp: Unwarped Images (Sess 4)', substruct('.','val', '{}',{3}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','sess', '()',{4}, '.','uwrfiles'));
+matlabbatch{6}.spm.spatial.normalise.write.subj.resample(5) = cfg_dep('Realign & Unwarp: Unwarped Images (Sess 5)', substruct('.','val', '{}',{3}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('.','sess', '()',{5}, '.','uwrfiles'));
+matlabbatch{6}.spm.spatial.normalise.write.woptions.bb = [-78 -112 -70
+                                                          78 76 85];
+matlabbatch{6}.spm.spatial.normalise.write.woptions.vox = [2 2 2];
+matlabbatch{6}.spm.spatial.normalise.write.woptions.interp = 4;
+matlabbatch{6}.spm.spatial.normalise.write.woptions.prefix = 'w';
+matlabbatch{7}.spm.spatial.smooth.data(1) = cfg_dep('Normalise: Write: Normalised Images (Subj 1)', substruct('.','val', '{}',{6}, '.','val', '{}',{1}, '.','val', '{}',{1}, '.','val', '{}',{1}), substruct('()',{1}, '.','files'));
+matlabbatch{7}.spm.spatial.smooth.fwhm = [6 6 6];
+matlabbatch{7}.spm.spatial.smooth.dtype = 0;
+matlabbatch{7}.spm.spatial.smooth.im = 0;
+matlabbatch{7}.spm.spatial.smooth.prefix = 's';

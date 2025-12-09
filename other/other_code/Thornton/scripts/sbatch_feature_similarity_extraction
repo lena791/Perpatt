@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# type: sbatch -J name -t time --mem MB script.sh
+# Keep lines starting with #SBATCH together and at top of script! Modify settings as appropriate.
+
+#SBATCH -J featsim					# Job name
+#SBATCH -o output/featsim-%j.out			# Output file name
+#SBATCH -p all					# Set partition to 'all' (don't change)
+#SBATCH --workdir=./				# Set working directory
+#SBATCH -t 2880					# Set runtime in hh:mm:ss, d-hh, d-hh:mm, mm:ss, or m
+#SBATCH --mem 10000				# Set amount of memory in MB (1GB = 1024 MB)
+#SBATCH -c 2
+#SBATCH --mail-user=miriamw@princeton.edu	# Set user email for notifications
+#SBATCH --mail-type=ALL				# Set notification type
+
+
+if [[ $# -ne 1 ]]; then echo "Please provide 1 argument: pfile"; exit; fi
+
+pfile="$(pwd)/$1"
+
+#run matlab from the command line as part of a submit job
+module load matlab/R2016b
+# run script
+matlab -nosplash -nojvm -nodisplay -nodesktop -r "try; feature_similarity_extraction_pfile('$pfile'); catch me; fprintf('%s / %s\n',me.identifier,me.message); end; exit"

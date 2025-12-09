@@ -1,0 +1,43 @@
+addpath('NiftiTools');
+InputDir='/projects/crunchie/frolichs/perpatt/perpatt_analysis/first_level/all_trait_SO_v1/';
+SjFolders=dir([InputDir 'sub*']);
+Subfolder='\oneGLMforRSA\';
+%maroi object???
+%VOIobj=load('projects/crunchie/frolichs/perpatt/perpatt_analysis/sphere_10-0_56_28_roi.mat');
+
+
+AllVOI_Sjdata=struct();
+VOIclasses=dir(VOIdefDir);
+VOIclasses(ismember( {VOIclasses.name}, {'.', '..'})) = []; 
+BetaDims=[79 95 79];
+for voiClass=1:numel(VOIclasses)
+    voiSubClasses=dir([VOIdefDir VOIclasses(voiClass).name '\*.nii']);
+    AllVOI_Sjdata.(VOIclasses(voiClass).name).masks=zeros([numel(voiSubClasses) BetaDims],'uint8');
+  
+    for voiSC=1:numel(voiSubClasses)
+        AllVOI_Sjdata.(VOIclasses(voiClass).name).VoiNames{voiSC}=voiSubClasses(voiSC).name(1:end-4);
+        VOImask=load_nii([VOIdefDir VOIclasses(voiClass).name '\' voiSubClasses(voiSC).name ]);
+        AllVOI_Sjdata.(VOIclasses(voiClass).name).masks(voiSC,:,:,:)=VOImask.img;
+    end
+end
+nSjsInInput=numel(SjFolders);
+for sj=1:nSjsInInput
+    betasFolder=[InputDir SjFolders(sj).name Subfolder];
+    betafileNames=dir([betasFolder 'beta*']);
+    for im=1:numel(betafileNames)
+        im
+        betaIm=load_nii([betasFolder betafileNames(im).name]);
+        for voiClass=1:numel(VOIclasses)
+             for voiSC=1:numel(AllVOI_Sjdata.(VOIclasses(voiClass).name).VoiNames)
+                  VOIname=AllVOI_Sjdata.(VOIclasses(voiClass).name).VoiNames{voiSC}; 
+                 VOIinds=find(AllVOI_Sjdata.(VOIclasses(voiClass).name).masks(voiSC,:));
+               %  AllVOI_Sjdata.(VOIclasses(voiClass).name).([VOIname '_Betas']);
+                  if im==1
+                     AllVOI_Sjdata.(VOIclasses(voiClass).name).([VOIname '_Betas'])=zeros(numel(betafileNames),numel(VOIinds),'single');
+                  end
+                  AllVOI_Sjdata.(VOIclasses(voiClass).name).([VOIname '_Betas'])(im,:)= betaIm.img(VOIinds);
+             end
+        end
+    end
+    save(['SingleSjROIbetaFiles\' SjFolders(sj).name '_SjROIbetas.mat'],'AllVOI_Sjdata');
+end    
